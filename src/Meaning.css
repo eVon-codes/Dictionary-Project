@@ -1,0 +1,22 @@
+.Meaning h3 {
+  color: #ff4f81;
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.Meaning .definition {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.Meaning .example {
+  font-style: italic;
+  color: #555;
+}
+
+.Meaning .synonyms,
+.Meaning .antonyms {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #ff4f81;
+}
